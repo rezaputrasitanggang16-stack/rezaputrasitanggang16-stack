@@ -1,4 +1,4 @@
-# Hi, I'm Reza Putra Sitanggang 👋
+# Hi, I'm Reza Putra Sitanggang S.Kom
 
 **Network Engineer & IT Support | MikroTik Certified (MTCNA, MTCRE)**
 
