@@ -30,6 +30,18 @@ Lulusan S1 Teknik Informatika dari **Universitas Hang Tuah Pekanbaru** (IPK 3.66
 
 ---
 
+---
+
+### 💼 Work & Training Experience
+
+* **Freelance IT Support** *(2025 – Present)*
+  * Menangani instalasi dan konfigurasi infrastruktur jaringan internet utama serta jalur cadangan (*backup link*) untuk operasional berbagai acara (*event*).
+  * Melakukan setup perangkat jaringan, komputer operasional, proyektor, sistem audio, serta *live troubleshooting* perangkat keras dan konektivitas selama acara berlangsung.
+
+* **Freelance Trainer Basic MikroTik — SMK Darussalam** *(2025)*
+  * Menyusun modul praktikum jaringan komputer dan membimbing siswa tingkat SMK dalam konfigurasi dasar MikroTik RouterOS.
+  * Mengajarkan implementasi IP Addressing, DHCP Server, NAT, Firewall dasar, manajemen bandwidth, serta teknik *troubleshooting* jaringan.
+    
 ### 📂 Featured Network Engineering Labs & Projects
 
 1. **[Enterprise Hospital Network Architecture & Smart IoT](https://github.com/rezaputrasitanggang16-stack/hospital-network-architecture-cisco-iot)**
